@@ -19,7 +19,7 @@ module.exports = {
         backgroundColor: "#FFFFFF",
       },
       package: "com.atomiciq.com",
-      versionCode: 2,
+      versionCode: 3,
       permissions: [
         "READ_CONTACTS",
         "WRITE_CONTACTS",
